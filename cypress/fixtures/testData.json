@@ -2,9 +2,10 @@
   "location": "France",
   "invalidLocation": "test",
    "traveller-name":"test name",
-   "travelMonthYear":"",
+   "travelMonthYear":"September 2025",
    "travelDates":[17,25],
    "dateOfBirth":"28/08/1988",
-   "address":"Unit 7 Gwydir Square, Kaleen ACT, Australia"
+   "address": "Unit 7 Gwydir Square, Kaleen ACT, Australia",
+   "travel_Dates": "17 Sep 2025 to 25 Sep 2025"
    
 }

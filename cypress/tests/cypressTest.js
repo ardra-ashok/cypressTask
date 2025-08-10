@@ -42,6 +42,7 @@ describe('Freely Application Purchase flow scenarios', () => {
 
     cy.get(locators.quotePageTitle, { timeout: 10000 }).should('exist')
     cy.get(locators.quotePageLocation, { timeout: 2000 }).should('contain.text', testData.location)
+    cy.get(locators.travelDatesText).should('contain.text', testData.travel_Dates)
     
 
   })
@@ -58,7 +59,7 @@ describe('Freely Application Purchase flow scenarios', () => {
     ).should('be.visible')
     cy.get(locators.countrySelectDropDown).type(testData.invalidLocation)
     cy.get(locators.noResultsFound).contains('No results found')
-    
+
   })
 
 
