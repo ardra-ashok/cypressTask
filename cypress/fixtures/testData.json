@@ -1,0 +1,10 @@
+{
+  "location": "France",
+  "invalidLocation": "test",
+   "traveller-name":"test name",
+   "travelMonthYear":"",
+   "travelDates":[17,25],
+   "dateOfBirth":"28/08/1988",
+   "address":"Unit 7 Gwydir Square, Kaleen ACT, Australia"
+   
+}
