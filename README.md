@@ -7,8 +7,7 @@ npm install
 
 Run Tests
 npm run cypress:open
-
-
+npm run cypress:open
 
 **Listed are the Manual Testsing scenarios:**
 
