@@ -33,8 +33,7 @@ describe('Freely App Purchase flow scenarios', () => {
 
     cy.contains(locators.loader, locators.loaderComment)
 
-    cy.get(locators.quotePageTitle, { timeout: 180000 }).should('exist')
-    // cy.get(locators.quotePageTitle, { timeout: 20000 }).should('exist')
+    cy.get(locators.quotePageTitle, { timeout: 20000 }).should('exist')
     cy.get(locators.quotePageLocation,{timeout:2000}).should('contain.text',testData.location)
 
   })

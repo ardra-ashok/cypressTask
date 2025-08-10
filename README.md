@@ -1,5 +1,16 @@
+#Cypress Test Repo
 
-Listed are the Manual Testsing scenarios:
+How to Setup:
+
+bash:
+npm install
+
+Run Tests
+npm run cypress:open
+
+
+
+**Listed are the Manual Testsing scenarios:**
 
 1. Choose a location, enter travel dates and birthdate and get a quote 
 2. Customizing the quote and add coverage with an optional Add-on (Gadget cover/ add cover for activities)
@@ -12,13 +23,11 @@ Listed are the Manual Testsing scenarios:
 9. Add/edit/update new destination/Travel dates /Travellers from the quote results page 
 10. Adding cover for an existing medical condition
 11. Adding a discount coupon code for the quote and verify its applied.
-12. Check different APIs working with valid and invalid inputs
 
 Automated Scenarios:
 1. Choose a location, enter travel dates and birthdate and get a quote 
 2. Search using invalid destination - seeing "No results found"
 3. Empty date of birth - returns a "Date of birth" required message
-3. Emptying or entering invalid Mandatory fields for purchases and validating error messages
 
 
 
