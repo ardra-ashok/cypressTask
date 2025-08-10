@@ -33,7 +33,7 @@ describe('Freely App Purchase flow scenarios', () => {
 
     cy.contains(locators.loader, locators.loaderComment)
 
-    cy.get(locators.quotePageTitle, { timeout: 20000 }).should('exist')
+    cy.get(locators.quotePageTitle, { timeout: 10000 }).should('exist')
     cy.get(locators.quotePageLocation,{timeout:2000}).should('contain.text',testData.location)
 
   })
@@ -47,6 +47,7 @@ describe('Freely App Purchase flow scenarios', () => {
     cy.get(locators.countrySelectDropDown).type(testData.invalidLocation)
     cy.get(locators.noResultsFound).contains('No results found')
   })
+  
 
   it('3. Empty date of birth - returns a "Date of birth" required message" ', () => {
     cy.get(locators.countrySelectBtn, { timeout: 10000 }).click()

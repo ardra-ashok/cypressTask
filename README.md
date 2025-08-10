@@ -1,4 +1,4 @@
-#Cypress Test Repo
+**Cypress Test Repo**
 
 How to Setup:
 
