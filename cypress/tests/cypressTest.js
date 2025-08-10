@@ -58,6 +58,7 @@ describe('Freely Application Purchase flow scenarios', () => {
     ).should('be.visible')
     cy.get(locators.countrySelectDropDown).type(testData.invalidLocation)
     cy.get(locators.noResultsFound).contains('No results found')
+    
   })
 
 
